@@ -156,3 +156,5 @@ g++ -std=c++20 -I module/src/main/cpp -Itests/stub \
   silently falling back to the default.
 - **Invalid `config.json`:** fix or remove it and use `webui.sh reset` (or `sync` to restore
   the backup); the module will not fall back to another package.
+> **Built on the work of [PREFARE](https://github.com/PREFARE)** — original source builder.
+
