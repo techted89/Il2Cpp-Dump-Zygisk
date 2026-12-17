@@ -1,4 +1,4 @@
-<p><img href='‎1797479115600.jpg‎'></p>
+![Zygisk Il2Cpp Dump](1797479115600.jpg)
 # Zygisk-Il2CppDumper
 Il2CppDumper with Zygisk, dump il2cpp data at runtime, can bypass protection, encryption and obfuscation.
 
