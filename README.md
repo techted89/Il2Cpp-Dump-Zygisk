@@ -1,3 +1,4 @@
+<p><img href='‎1797479115600.jpg‎'></p>
 # Zygisk-Il2CppDumper
 Il2CppDumper with Zygisk, dump il2cpp data at runtime, can bypass protection, encryption and obfuscation.
 
